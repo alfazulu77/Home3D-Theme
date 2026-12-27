@@ -1,6 +1,6 @@
 {
   "name": "home3d-theme",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "license": "MIT",
   "scripts": { "build": "esbuild src/index.js --bundle --minify --format=iife --target=es2020 --outfile=home3d-theme.js" },
   "devDependencies": { "esbuild": "^0.28.2" }

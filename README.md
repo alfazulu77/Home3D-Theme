@@ -3,7 +3,7 @@
 ![Home3D Temi](images/icon.png)
 
 [![HACS Custom](https://img.shields.io/badge/HACS-Custom-41BDF5.svg)](https://hacs.xyz)
-![Versione](https://img.shields.io/badge/versione-2.0.0-orange)
+![Versione](https://img.shields.io/badge/versione-2.1.0-orange)
 ![Home3D](https://img.shields.io/badge/richiede%20%2F%20requires-Home3D%201.3.0-8a6d3b)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
@@ -17,9 +17,13 @@ Tutti i temi per la card [Home3D](https://github.com/alfazulu77/Home3D) in un so
 |---|---|---|
 | 🏰 **Castello delle Lanterne** | pietra, torri, lanterne, mobili medievali, camini e carrozze | `castello` |
 | 🍬 **Isola Gommosa** | cubi di gelatina pastello su un'isoletta, con i Gommini che saltellano tra le stanze | `gommosa` |
+| 🔌 **Scheda Madre** | circuiti stampati, chip, condensatori e impulsi di luce che corrono tra le stanze | `scheda` |
+| ⚙️ **Officina a Vapore** | steampunk: ottone, tubi, ingranaggi e un Inventore volante che ogni tanto passa a riparare qualcosa | `vapore` |
 
 ![Castello delle Lanterne](images/castello.png)
 ![Isola Gommosa](images/isola-gommosa.png)
+![Scheda Madre](images/scheda-madre.png)
+![Officina a Vapore](images/officina-a-vapore.png)
 
 ### Installazione con HACS o Marketplace
 
@@ -31,7 +35,7 @@ Prima questo repository si chiamava **Home3D-Castello** e conteneva solo il cast
 
 ### Installazione manuale
 
-Copia `home3d-theme.js` in `/config/www/` e aggiungi la risorsa `/local/home3d-theme.js?v=2.0.0`, tipo **Modulo JavaScript**. A ogni aggiornamento cambia il numero dopo `?v=`.
+Copia `home3d-theme.js` in `/config/www/` e aggiungi la risorsa `/local/home3d-theme.js?v=2.1.0`, tipo **Modulo JavaScript**. A ogni aggiornamento cambia il numero dopo `?v=`.
 
 ### Come si usa
 
@@ -47,6 +51,8 @@ Every theme for the [Home3D](https://github.com/alfazulu77/Home3D) card in one p
 |---|---|---|
 | 🏰 **Lantern Castle** | stone, towers, lanterns, medieval furniture, fireplaces and coaches | `castello` |
 | 🍬 **Gummy Island** | pastel jelly cubes on a little island, with Gummlings hopping around the rooms | `gommosa` |
+| 🔌 **Motherboard** | printed circuits, chips, capacitors and light pulses running between rooms | `scheda` |
+| ⚙️ **Steamworks** | steampunk: brass, pipes, gears and a flying Inventor who drops in now and then to fix something | `vapore` |
 
 ### Install with HACS or Marketplace
 
@@ -58,7 +64,7 @@ This repository used to be called **Home3D-Castello** and held only the castle. 
 
 ### Manual install
 
-Copy `home3d-theme.js` to `/config/www/` and add the resource `/local/home3d-theme.js?v=2.0.0`, type **JavaScript module**. Change the number after `?v=` on every update.
+Copy `home3d-theme.js` to `/config/www/` and add the resource `/local/home3d-theme.js?v=2.1.0`, type **JavaScript module**. Change the number after `?v=` on every update.
 
 ### How to use it
 
@@ -68,6 +74,7 @@ Open Home3D as an **administrator**, tap the **cube** and pick one under **Theme
 
 ### Versioni / Changelog
 
+- **2.1.0** – nuovi temi Scheda Madre e Officina a Vapore / new Motherboard and Steamworks themes
 - **2.0.0** – diventa un pacchetto di temi; nuovo tema Isola Gommosa / now a theme pack; new Gummy Island theme
 - **1.1.0** – Castello delle Lanterne / Lantern Castle
 
