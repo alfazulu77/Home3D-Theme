@@ -1,0 +1,11 @@
+{
+  "name": "home3d-castello",
+  "version": "1.1.0",
+  "license": "MIT",
+  "scripts": {
+    "build": "esbuild src/home3d-castello.js --bundle --minify --format=iife --target=es2020 --outfile=home3d-castello.js"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}
