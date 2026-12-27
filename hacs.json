@@ -1,6 +1,6 @@
 {
-  "name": "Home3D – Castello delle Lanterne",
-  "filename": "home3d-castello.js",
+  "name": "Home3D – Temi / Themes",
+  "filename": "home3d-theme.js",
   "render_readme": true,
   "homeassistant": "2024.10.0"
 }
