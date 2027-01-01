@@ -3,4 +3,5 @@ import './castello/home3d-castello.js';
 import './gommosa/home3d-gommosa.js';
 import './scheda/home3d-scheda.js';
 import './vapore/home3d-vapore.js';
-console.info('Home3D Temi / Themes 2.1.0');
+import './mattoncini/home3d-mattoncini.js';
+console.info('Home3D Temi / Themes 2.2.0');
